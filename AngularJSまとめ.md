@@ -4,9 +4,9 @@
 
 ### Angular JSの入れ方
 公式サイト：https://docs.angularjs.org/api/ng/input/input%5Bcheckbox%5D
-- index.htmlに<html lang="ja" ng-app>を入力
-- <head>に<script src="https://code.angularjs.org/angular-1.0.1.min.js"></script>を入れる
-※<script>は、別シートや外部との紐付けを明示するようなもの
+- index.htmlにhtml lang="ja" ng-appを入力
+- headにscript src="https://code.angularjs.org/angular-1.0.1.min.js"を入れる
+※scriptは、別シートや外部との紐付けを明示するようなもの
 
 ### ng-***の種類
 - ng-controller=""：コントローラーに定義した挙動を引っ張ってくる
